@@ -55,6 +55,23 @@ def fetch_expense_summary(start_date,end_date):
         data = cursor.fetchall()
         return data
 
+def fetch_expense_summary_month():
+    logger.info(f"fetch_expense_summary_month")
+    with get_db_cursor(commit=True) as cursor:
+        cursor.execute(
+        """
+            SELECT 
+                YEAR(expense_date) AS year,
+                MONTH(expense_date) AS month,
+                SUM(amount) AS total
+            FROM expenses
+            GROUP BY YEAR(expense_date), MONTH(expense_date)
+            ORDER BY year, month
+            """
+        )
+        data = cursor.fetchall()
+        return data
+
 if __name__ == "__main__":
     expenses = fetch_expense_summary("2024-08-01","2024-08-05")
     print(expenses)

@@ -49,3 +49,9 @@ def get_analytics(date_range:DateRange):
             "percentage":percentage
         }
     return breakdown
+@app.get("/analytics_month")
+def get_analytics_month():
+    data=db_helper.fetch_expense_summary_month()
+    if data is None:
+        raise HTTPException(status_code=500,details="Failed to retrieve expense summary as per month from the database")
+    return data

@@ -45,3 +45,63 @@
 2025-12-18 18:56:18,938 - db_helper.py - INFO - delete_expenses_for_date:2024-08-08
 2025-12-18 18:56:18,953 - db_helper.py - INFO - insert_expenses_for_date:2024-08-08
 2025-12-18 19:02:57,957 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:07:48,915 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:20:17,216 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:23:37,839 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:24:37,613 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:26:33,844 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:26:39,479 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:26:41,564 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:28:02,164 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-08
+2025-12-18 19:28:07,239 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:28:09,340 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:30:44,208 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:30:47,965 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:30:50,052 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:31:28,426 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:31:32,264 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:31:34,346 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:33:47,427 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:33:51,936 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:33:54,030 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:35:15,112 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:35:18,690 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:35:20,790 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:37:20,104 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:37:23,735 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:37:25,846 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:40:41,279 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:40:44,964 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:40:47,124 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:41:58,012 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:42:01,488 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:42:03,584 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-18 19:42:31,878 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:42:35,962 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-18 19:42:38,065 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-19 20:57:56,799 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 20:58:20,661 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 20:58:22,777 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-19 21:00:35,473 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:03:39,095 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:04:41,045 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-19 21:04:53,346 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:04:55,445 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-19 21:08:37,840 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:18:32,409 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:19:03,900 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:21:13,715 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:21:59,578 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:24:02,943 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:27:13,449 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:27:29,102 - db_helper.py - INFO - fetch_expense_summary_month:2024-08-01 and 2024-08-05
+2025-12-19 21:32:54,179 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:34:02,400 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:34:07,171 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:36:00,114 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:36:17,175 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:36:20,257 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:40:32,102 - db_helper.py - INFO - fetch_expense_summary_month
+2025-12-19 21:40:59,996 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
+2025-12-19 21:41:02,093 - db_helper.py - INFO - fetch_expense_summary:2024-08-01 and 2024-08-05
+2025-12-19 21:41:07,048 - db_helper.py - INFO - fetch_expenses_for_date:2024-08-01
